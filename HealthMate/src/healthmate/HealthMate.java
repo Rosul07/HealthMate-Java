@@ -8,6 +8,6 @@ Nutrition user2 = new Nutrition("apple", "banana","maryam", 19 ,1.50 , 45 ,"Fema
        System.out.println(" user1 "+ user1);
        System.out.println(" user sugget meal : " + user2.suggestMeal());
        System.out.println(" user sugget snack : "+ user2.suggestSnack());
-       System.out.println(" user2  "+ user2);
+       System.out.println(" user2 : "+ user2);
       
     }}
